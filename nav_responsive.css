@@ -1,0 +1,73 @@
+/* ---------------------------------------------------------------------- */
+/* DEFAULT STYLES (LARGE SCREEN: Horizontal Layout) */
+/* ---------------------------------------------------------------------- */
+
+/* Default Header Background (Black) */
+header {
+    background-color: #1f2937; /* Dark Gray / Black */
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style-type: none; 
+    margin: 0;
+    padding: 0;
+    display: flex; /* Makes the list items horizontal */
+    justify-content: center; /* Centers the links */
+}
+
+nav li {
+    margin: 0 15px; /* Spacing between horizontal links */
+}
+
+nav a {
+    text-decoration: none; 
+    color: white; 
+    padding: 10px 15px; 
+    display: block;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #374151; /* Slight hover effect */
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* MEDIA QUERY (SMALL SCREEN: Vertical Layout & Gray Background) */
+/* ---------------------------------------------------------------------- */
+
+@media (max-width: 768px) {
+    
+    /* 1. Change the Header Background Color to Gray */
+    header {
+        background-color: #6b7280; /* Gray color */
+    }
+
+    /* 2. Convert Navigation to a Vertical List */
+    nav ul {
+        flex-direction: column; /* Stack the list items vertically */
+        align-items: center; /* Center the vertical list */
+        width: 100%;
+    }
+
+    /* 3. Adjust link spacing for the vertical stack */
+    nav li {
+        margin: 0; /* Remove horizontal margins */
+        width: 100%; /* Make each link take full width */
+        text-align: center;
+    }
+    
+    /* 4. Ensure links have full-width padding and a separator line */
+    nav a {
+        padding: 12px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        width: 100%;
+    }
+
+    /* Remove the bottom border from the last link for a clean edge */
+    nav ul li:last-child a {
+        border-bottom: none;
+    }
+}
